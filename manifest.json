@@ -1,0 +1,22 @@
+{
+  "name": "LIFE RPG — حوّل حياتك إلى مغامرة تطوّر",
+  "short_name": "LIFE RPG",
+  "description": "تطبيق تطوير ذاتي وإدارة حياة بأسلوب RPG مع مهام وعادات وشجرة مهارات وإنجازات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0e1a",
+  "theme_color": "#7c3aed",
+  "categories": ["productivity", "lifestyle", "education"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
